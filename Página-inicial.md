@@ -5,7 +5,7 @@ O Cannonau é um [HPC](https://en.wikipedia.org/wiki/High-performance_computing)
 Abaixo encontra-se um indicie do Cannonau, com a lista de programas atualmente instalados e seu manual de instalação
 
 * Primeira conexão
-* Softwares
+* Programas
 
 
 Para qualquer dúvida, entrar em contato com os administradores do cluster.
