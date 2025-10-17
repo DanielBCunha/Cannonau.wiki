@@ -6,6 +6,6 @@
 
 * GROMACS (em construção)
 
-* PyRosetta
+* [PyRosetta](https://github.com/DanielBCunha/Cannonau/wiki/PyRosetta)
 
 * Rosetta (em construção)
