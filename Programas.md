@@ -2,7 +2,7 @@
 
 * [PBEE](https://github.com/DanielBCunha/Cannonau/wiki/PBEE)
 
-* MPNN
+* [MPNN](https://github.com/DanielBCunha/Cannonau/wiki/MPNN)
 
 * GROMACS (em construção)
 
