@@ -1,10 +1,8 @@
 * [Deep Learning Binder Design](https://github.com/DanielBCunha/Cannonau/wiki/Deep-Learning-Binder-Design)
 
-* PBEE
+* [PBEE](https://github.com/DanielBCunha/Cannonau/wiki/PBEE)
 
 * MPNN
-
-* PBEE
 
 * GROMACS (em construção)
 
