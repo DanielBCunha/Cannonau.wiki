@@ -1,5 +1,7 @@
 [PBEE](https://github.com/chavesejf/PBEE) (Protein Binding Energy Estimator) é um software desenvolvido por Elton Chaves, egresso do grupo, que utiliza o modelo machine learning baseado em descritores do Rosetta para prever a afinidade de ligação de complexos proteína - proteína.
 
+Atualmente, o script não está destinado para paralelizarão de jobs pelo slurm, e rodará apenas em um nó
+
 Script para utilização:
 ```bash
 #!/bin/bash
