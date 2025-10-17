@@ -4,7 +4,7 @@ O Cannonau é um [HPC](https://en.wikipedia.org/wiki/High-performance_computing)
 
 Abaixo encontra-se um indicie do Cannonau, com a lista de programas atualmente instalados e seu manual de instalação
 
-* Primeira conexão
+* [Primeira conexão](https://github.com/DanielBCunha/Cannonau/wiki/Primeira-conex%C3%A3o)
 * [Programas](https://github.com/DanielBCunha/Cannonau/wiki/Programas)
 
 
