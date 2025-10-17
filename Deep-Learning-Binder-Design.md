@@ -16,8 +16,8 @@ source /opt/env.d/cluster_env.sh
 conda activate proteinmpnn_binder_design
 
 ### User configurations ###
-INPUT_DIR="/scratch/daniel/test"
-OUTPUT_DIR="/scratch/daniel/test"
+INPUT_DIR="/"
+OUTPUT_DIR="/"
 SEQ_PER_STRUCT="1"
 FAST_RELAX_CYCLES="0"
 TEMP="0.3"                      #Higher temperatures mean more diversity, however too much diversity can cause unnatural structures to come up
