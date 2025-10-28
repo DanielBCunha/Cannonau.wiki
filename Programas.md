@@ -11,6 +11,8 @@ Abaixo encontra-se um indicie de programas instalados no Cannonau, assim como o 
 
 * GROMACS (em construção)
 
+* [OpenMM](https://github.com/DanielBCunha/Cannonau/wiki/OpenMM)
+
 * [PyRosetta](https://github.com/DanielBCunha/Cannonau/wiki/PyRosetta)
 
 * Rosetta (em construção)
