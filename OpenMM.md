@@ -1,6 +1,6 @@
 OpenMM é um software de simulação de dinâmica molecular, com objetivo de ser fácil e acessível, com poucas linhas de comando necessárias.
 
-Para utilizar o programa, é necessário alguns arquivos. Primeiramente, é necessário um diretório com os arquivos de simulação, incluindo PDB e campos de força. Os arquivos padrão do OpenMM estão localizados em "~".
+Para utilizar o programa, é necessário alguns arquivos. Primeiramente, é necessário um diretório com os arquivos de simulação, incluindo PDB e campos de força.
 
 É recomendável que um único diretório seja criado para a dinâmica, e que esse diretório inclua todos os arquivos necessários, incluindo o arquivo script em python para a simulação.
 
