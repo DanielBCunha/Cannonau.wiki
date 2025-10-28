@@ -9,7 +9,7 @@ Abaixo encontra-se um indicie de programas instalados no Cannonau, assim como o 
 
 * [MPNN](https://github.com/DanielBCunha/Cannonau/wiki/MPNN)
 
-* GROMACS (em construção)
+* [[GROMACS]]
 
 * [OpenMM](https://github.com/DanielBCunha/Cannonau/wiki/OpenMM)
 
