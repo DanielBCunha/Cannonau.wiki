@@ -1,4 +1,5 @@
-``#!/bin/bash
+```
+#!/bin/bash
 #SBATCH --job-name=rosetta          # Job name
 #SBATCH --output=output.txt         # Standard output file
 ###SBATCH --error=error.txt         # Standard error file
