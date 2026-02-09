@@ -15,4 +15,6 @@ Abaixo encontra-se um indicie de programas instalados no Cannonau, assim como o 
 
 * [PyRosetta](https://github.com/DanielBCunha/Cannonau/wiki/PyRosetta)
 
+* [[MAFFT]]
+
 * Rosetta (em construção)
