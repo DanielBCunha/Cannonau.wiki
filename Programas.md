@@ -18,3 +18,5 @@ Abaixo encontra-se um indicie de programas instalados no Cannonau, assim como o 
 * [[MAFFT]]
 
 * Rosetta (em construção)
+
+* AlphaFold 3 (em construção)
